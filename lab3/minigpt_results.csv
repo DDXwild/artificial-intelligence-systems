@@ -1,0 +1,13 @@
+section,model,setting,metric,value
+minigpt,minigpt_v1,base_4L_ctx64,val_loss,5.010891914367676
+minigpt,minigpt_v1,base_4L_ctx64,best_iter,3999.0
+minigpt,minigpt_v1,base_4L_ctx64,n_params,2856000.0
+minigpt,minigpt_v1,base_4L_ctx64,train_minutes,2.81
+minigpt,minigpt_v2,deeper_6L_ctx64,val_loss,4.968423843383789
+minigpt,minigpt_v2,deeper_6L_ctx64,best_iter,3999.0
+minigpt,minigpt_v2,deeper_6L_ctx64,n_params,3251776.0
+minigpt,minigpt_v2,deeper_6L_ctx64,train_minutes,3.84
+minigpt,minigpt_v3,longctx_4L_ctx128,val_loss,4.949098587036133
+minigpt,minigpt_v3,longctx_4L_ctx128,best_iter,3999.0
+minigpt,minigpt_v3,longctx_4L_ctx128,n_params,2864192.0
+minigpt,minigpt_v3,longctx_4L_ctx128,train_minutes,4.71

@@ -1,0 +1,33 @@
+section,model,setting,metric,value
+minigpt,minigpt_v1,base_4L_ctx64,val_loss,5.010891914367676
+minigpt,minigpt_v1,base_4L_ctx64,best_iter,3999.0
+minigpt,minigpt_v1,base_4L_ctx64,n_params,2856000.0
+minigpt,minigpt_v1,base_4L_ctx64,train_minutes,2.81
+minigpt,minigpt_v2,deeper_6L_ctx64,val_loss,4.968423843383789
+minigpt,minigpt_v2,deeper_6L_ctx64,best_iter,3999.0
+minigpt,minigpt_v2,deeper_6L_ctx64,n_params,3251776.0
+minigpt,minigpt_v2,deeper_6L_ctx64,train_minutes,3.84
+minigpt,minigpt_v3,longctx_4L_ctx128,val_loss,4.949098587036133
+minigpt,minigpt_v3,longctx_4L_ctx128,best_iter,3999.0
+minigpt,minigpt_v3,longctx_4L_ctx128,n_params,2864192.0
+minigpt,minigpt_v3,longctx_4L_ctx128,train_minutes,4.71
+sentiment,xlmr_twitter,threshold=0.5 (базово),accuracy,0.95
+sentiment,xlmr_twitter,threshold=0.5 (базово),f1,0.952
+sentiment,xlmr_twitter,threshold=0.3,accuracy,0.95
+sentiment,xlmr_twitter,threshold=0.3,f1,0.952
+sentiment,xlmr_twitter,threshold=0.7,accuracy,0.95
+sentiment,xlmr_twitter,threshold=0.7,f1,0.952
+sentiment,xlmr_twitter,"3 класи, neutral = помилка",accuracy,0.95
+sentiment,xlmr_twitter,"3 класи, neutral = помилка",f1,0.952
+sentiment,xlmr_twitter,,n_params,278045955.0
+sentiment,xlmr_twitter,,ms_per_text,10.38
+sentiment,distilbert_multi,threshold=0.5 (базово),accuracy,0.65
+sentiment,distilbert_multi,threshold=0.5 (базово),f1,0.533
+sentiment,distilbert_multi,threshold=0.3,accuracy,0.75
+sentiment,distilbert_multi,threshold=0.3,f1,0.783
+sentiment,distilbert_multi,threshold=0.7,accuracy,0.65
+sentiment,distilbert_multi,threshold=0.7,f1,0.462
+sentiment,distilbert_multi,"3 класи, neutral = помилка",accuracy,0.65
+sentiment,distilbert_multi,"3 класи, neutral = помилка",f1,0.533
+sentiment,distilbert_multi,,n_params,135326979.0
+sentiment,distilbert_multi,,ms_per_text,5.32
